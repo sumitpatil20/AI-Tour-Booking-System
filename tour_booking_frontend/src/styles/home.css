@@ -1,0 +1,229 @@
+.hero{
+
+  min-height:60vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  background:
+  linear-gradient(
+    135deg,
+    #0F4C81,
+    #00A8A8
+  );
+
+  color:white;
+
+  border-radius:
+  0 0 30px 30px;
+}
+
+.hero h1{
+
+  font-size:3rem;
+
+  font-weight:700;
+}
+
+.hero p{
+
+  font-size:1.2rem;
+
+  max-width:700px;
+
+  margin:auto;
+}
+
+
+.destination-card{
+
+  overflow:hidden;
+}
+
+.destination-card img{
+
+  height:220px;
+
+  object-fit:cover;
+}
+
+.destination-card h5{
+
+  color:
+  var(--primary);
+}
+
+
+.package-price{
+
+  font-size:1.4rem;
+
+  font-weight:700;
+
+  color:
+  var(--secondary);
+}
+
+.book-btn{
+
+  background:
+  var(--primary);
+
+  color:white;
+
+  border:none;
+
+  width:100%;
+}
+
+.book-btn:hover{
+
+  background:
+  var(--secondary);
+}
+
+.form-control,
+.form-select{
+
+  border-radius:12px;
+
+  padding:12px;
+}
+
+.form-control:focus,
+.form-select:focus{
+
+  border-color:
+  var(--secondary);
+
+  box-shadow:
+  0 0 0 0.15rem
+  rgba(0,168,168,.25);
+}
+
+.btn-primary{
+
+  background:
+  var(--primary)
+  !important;
+
+  border:none;
+}
+
+.btn-primary:hover{
+
+  background:
+  var(--secondary)
+  !important;
+}
+
+.btn-success{
+
+  background:
+  var(--secondary)
+  !important;
+
+  border:none;
+}
+
+.wishlist-btn{
+
+  background:none;
+
+  border:none;
+}
+
+.wishlist-btn svg{
+
+  transition:0.3s;
+}
+
+.wishlist-btn:hover svg{
+
+  transform:scale(1.2);
+}
+.package-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-8px);
+}
+
+.package-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+  border: none;
+
+  background: white;
+
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.package-card .card-body {
+  padding: 20px;
+}
+.ai-response{
+
+  background:white;
+
+  padding:25px;
+
+  border-radius:16px;
+
+  box-shadow:
+  var(--shadow);
+
+  line-height:1.8;
+}
+
+.footer{
+
+  background:
+  var(--primary);
+
+  color:white;
+
+  padding:25px;
+
+  text-align:center;
+
+  margin-top:50px;
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+
+    font-size:2rem;
+  }
+
+  .section-title{
+
+    font-size:1.6rem;
+  }
+
+  .navbar-brand{
+
+    font-size:1.3rem;
+  }
+}

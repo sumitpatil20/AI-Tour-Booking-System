@@ -1,0 +1,7 @@
+package com.tbs.service.impl;
+
+import com.tbs.service.UserService;
+
+public class UserServiceImpl implements UserService {
+
+}

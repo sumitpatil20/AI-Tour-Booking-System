@@ -1,0 +1,18 @@
+package com.tbs.entities;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="travellers")
+public class Traveller extends BaseEntity{
+	
+	@Column(name="traveller_name")
+	private String travellerName;
+
+	private Integer age;
+
+	private String gender;
+}
+

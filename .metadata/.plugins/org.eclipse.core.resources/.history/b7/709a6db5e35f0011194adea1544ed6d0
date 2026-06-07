@@ -1,0 +1,17 @@
+package com.tbs.entities;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.ManyToOne;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="package_images")
+public class PackageImage extends BaseEntity{
+	
+	@Column(name ="image_url")
+	private String imageUrl;
+	
+	@ManyToOne
+	private TourPackage tourPackage;
+}

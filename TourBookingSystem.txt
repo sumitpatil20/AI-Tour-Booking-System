@@ -1,0 +1,24 @@
+Swagger Link 
+http://localhost:8080/tour/swagger-ui/index.html
+
+| Parent Entity | Child Entity     | Relationship                    |
+| ------------- | ---------------- | ------------------------------- |
+| User          | TourPackage      | One-To-Many                     |
+| Destination   | TourPackage      | One-To-Many                     |
+| TourPackage   | PackageImage     | One-To-Many                     |
+| TourPackage   | PackageItinerary | One-To-Many                     |
+| TourPackage   | Hotel            | Many-To-Many (via PackageHotel) |
+| User          | Booking          | One-To-Many                     |
+| TourPackage   | Booking          | One-To-Many                     |
+| Booking       | Traveller        | One-To-Many                     |
+| Booking       | Payment          | One-To-One                      |
+| User          | Review           | One-To-Many                     |
+| TourPackage   | Review           | One-To-Many                     |
+| User          | Wishlist         | One-To-Many                     |
+| TourPackage   | Wishlist         | One-To-Many                     |
+| User          | Notification     | One-To-Many                     |
+| User          | AIQuery          | One-To-Many                     |
+
+
+Gemini API -> AQ.Ab8RN6IMtUlCGg8bxlGf74HH604xvJWvpXQ5S9MdA6RSMQia5A
+

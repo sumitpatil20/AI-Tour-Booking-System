@@ -1,0 +1,20 @@
+package com.tbs.repository;
+
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.tbs.entities.PackageItinerary;
+import com.tbs.entities.TourPackage;
+
+@Repository
+public interface PackageItineraryRepository extends JpaRepository<PackageItinerary, Long> {
+
+	Optional<TourPackage> findByIdAndIsActiveTrue(Long itineraryId);
+
+	Optional<TourPackage> findByTourPackageAndIsActiveTrue(TourPackage tourPackage);
+
+	
+
+}

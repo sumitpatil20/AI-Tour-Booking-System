@@ -1,0 +1,75 @@
+package com.tbs.serviceImpl;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.stereotype.Service;
+
+import com.tbs.dto.destination.DestinationRequestDTO;
+import com.tbs.dto.destination.DestinationResponseDTO;
+import com.tbs.entities.Destination;
+import com.tbs.exceptions.ResourceNotFoundException;
+import com.tbs.repository.DestinationRepository;
+import com.tbs.service.DestinationService;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class DestinationServiceImpl implements DestinationService {
+
+	private final DestinationRepository destinationRepo;
+
+	private final ModelMapper mapper;
+
+	@Override
+	public DestinationResponseDTO addDestination(DestinationRequestDTO dto) {
+
+		Destination destination = mapper.map(dto, Destination.class);
+
+		Destination savedDestination = destinationRepo.save(destination);
+
+		return mapper.map(savedDestination, DestinationResponseDTO.class);
+	}
+
+	@Override
+	public DestinationResponseDTO getDestinationById(Long destinationId) {
+
+		Destination destination = destinationRepo.findById(destinationId)
+				.orElseThrow(() -> new ResourceNotFoundException("Destination not found with id : " + destinationId));
+
+		return mapper.map(destination, DestinationResponseDTO.class);
+	}
+
+	@Override
+	public List<DestinationResponseDTO> getAllDestinations() {
+
+		return destinationRepo.findAll().stream()
+				.map(destination -> mapper.map(destination, DestinationResponseDTO.class)).collect(Collectors.toList());
+	}
+
+	@Override
+	public DestinationResponseDTO updateDestination(Long destinationId, DestinationRequestDTO dto) {
+
+		Destination destination = destinationRepo.findById(destinationId)
+				.orElseThrow(() -> new ResourceNotFoundException("Destination not found with id : " + destinationId));
+
+		mapper.map(dto, destination);
+
+		Destination updatedDestination = destinationRepo.save(destination);
+
+		return mapper.map(updatedDestination, DestinationResponseDTO.class);
+	}
+
+	@Override
+	public String deleteDestination(Long destinationId) {
+
+		Destination destination = destinationRepo.findById(destinationId)
+				.orElseThrow(() -> new ResourceNotFoundException("Destination not found with id : " + destinationId));
+
+		destinationRepo.delete(destination);
+
+		return "Destination Deleted Successfully";
+	}
+}

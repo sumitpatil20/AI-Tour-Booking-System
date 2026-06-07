@@ -1,0 +1,77 @@
+package com.tbs.serviceImpl;
+
+import java.util.List;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import com.tbs.dto.PackageItineraryRequestDTO;
+import com.tbs.dto.PackageItineraryResponseDTO;
+import com.tbs.entities.PackageItinerary;
+import com.tbs.entities.TourPackage;
+import com.tbs.exceptions.ResourceNotFoundException;
+import com.tbs.repository.PackageItineraryRepository;
+import com.tbs.repository.TourPackageRepository;
+import com.tbs.service.PackageItineraryService;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+@Transactional
+public class PackageItineraryServiceImpl implements PackageItineraryService {
+
+	private final PackageItineraryRepository itineraryRepo;
+
+	private final TourPackageRepository packageRepo;
+
+	private final ModelMapper mapper;
+
+	@Override
+	public PackageItineraryResponseDTO addItinerary(Long packageId, PackageItineraryRequestDTO dto) {
+
+		TourPackage tourPackage = packageRepo.findByIdAndIsActiveTrue(packageId)
+				.orElseThrow(() -> new ResourceNotFoundException("Package not found"));
+
+		PackageItinerary itinerary = mapper.map(dto, PackageItinerary.class);
+
+		itinerary.setTourPackage(tourPackage);
+
+		return mapper.map(itineraryRepo.save(itinerary), PackageItineraryResponseDTO.class);
+	}
+
+	@Override
+	public List<PackageItineraryResponseDTO> getItineraryByPackage(Long packageId) {
+
+		TourPackage tourPackage = packageRepo.findByIdAndIsActiveTrue(packageId)
+				.orElseThrow(() -> new ResourceNotFoundException("Package not found"));
+
+		return itineraryRepo.findByTourPackageAndIsActiveTrue(tourPackage).stream()
+				.map(itinerary -> mapper.map(itinerary, PackageItineraryResponseDTO.class)).toList();
+	}
+
+	@Override
+	public PackageItineraryResponseDTO updateItinerary(Long itineraryId, PackageItineraryRequestDTO dto) {
+
+		PackageItinerary itinerary = itineraryRepo.findByIdAndIsActiveTrue(itineraryId)
+				.orElseThrow(() -> new ResourceNotFoundException("Itinerary not found"));
+
+		mapper.map(dto, itinerary);
+
+		return mapper.map(itineraryRepo.save(itinerary), PackageItineraryResponseDTO.class);
+	}
+
+	@Override
+	public String deleteItinerary(Long itineraryId) {
+
+		PackageItinerary itinerary = itineraryRepo.findByIdAndIsActiveTrue(itineraryId)
+				.orElseThrow(() -> new ResourceNotFoundException("Itinerary not found"));
+
+		itinerary.setIsActive(false);
+
+		itineraryRepo.save(itinerary);
+
+		return "Itinerary Deleted Successfully";
+	}
+}

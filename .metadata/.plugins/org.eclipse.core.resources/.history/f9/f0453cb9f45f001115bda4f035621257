@@ -1,0 +1,11 @@
+package com.tbs.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.tbs.entities.PackageItinerary;
+
+public interface PackageItineraryRepository extends JpaRepository<PackageItinerary, Long> {
+
+	
+
+}

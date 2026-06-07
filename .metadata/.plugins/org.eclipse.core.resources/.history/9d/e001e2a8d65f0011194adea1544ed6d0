@@ -1,0 +1,8 @@
+package com.tbs.security;
+
+import java.beans.JavaBean;
+
+@JavaBean
+public class SecurityConfig {
+
+}

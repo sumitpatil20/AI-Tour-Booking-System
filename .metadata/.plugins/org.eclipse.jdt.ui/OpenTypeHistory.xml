@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.entities{BaseEntity.java[BaseEntity" modifiers="1" timestamp="1780562978817"/>
+    <typeInfo handle="=tour_booking_system/C:\/Users\/sumit\/.m2\/repository\/org\/springframework\/data\/spring-data-jpa\/3.5.11\/spring-data-jpa-3.5.11.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.data=/=/maven.artifactId=/spring-data-jpa=/=/maven.version=/3.5.11=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.data.jpa.repository(JpaRepository.class[JpaRepository" modifiers="1537" timestamp="1780328704152"/>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.service{DestinationService.java[DestinationService" modifiers="513" timestamp="1780636511181"/>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.service{AdminService.java[AdminService" modifiers="513" timestamp="1780710895242"/>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.service{BookingService.java[BookingService" modifiers="513" timestamp="1780711547005"/>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.service{TravellerService.java[TravellerService" modifiers="513" timestamp="1780712561652"/>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.service{PaymentService.java[PaymentService" modifiers="513" timestamp="1780713393861"/>
+    <typeInfo handle="=tour_booking_system/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tbs.service{ReviewService.java[ReviewService" modifiers="513" timestamp="1780714947531"/>
+</typeInfoHistroy>

@@ -1,0 +1,5 @@
+package com.tbs.service;
+
+public interface UserService {
+
+}

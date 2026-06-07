@@ -1,0 +1,36 @@
+.navbar{
+
+  background:
+  var(--primary)
+  !important;
+
+  padding:
+  14px 0;
+}
+
+.navbar-brand{
+
+  font-size:
+  1.6rem;
+
+  font-weight:
+  bold;
+
+  color:white !important;
+}
+
+.nav-link{
+
+  color:white !important;
+
+  margin-left:15px;
+
+  font-weight:500;
+}
+
+.nav-link:hover{
+
+  color:
+  var(--accent)
+  !important;
+}

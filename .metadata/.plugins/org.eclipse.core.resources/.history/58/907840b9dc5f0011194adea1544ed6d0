@@ -1,0 +1,5 @@
+package com.tbs.auth;
+
+public interface AuthService {
+
+}

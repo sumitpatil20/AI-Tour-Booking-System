@@ -1,0 +1,5 @@
+package com.tbs.exceptions_handler;
+
+public class GlobalExceptionHandler {
+
+}

@@ -1,0 +1,5 @@
+package com.tbs.security;
+
+public class JwtAuthenticationEntryPoint {
+
+}

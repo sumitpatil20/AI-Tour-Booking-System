@@ -1,0 +1,5 @@
+package com.tbs.serviceImpl;
+
+public class ContactMessageServiceImpl {
+
+}

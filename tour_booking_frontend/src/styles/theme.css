@@ -1,0 +1,27 @@
+:root {
+
+  --primary: #0F4C81;
+  --secondary: #00A8A8;
+  --accent: #FFB703;
+
+  --bg: #F8FAFC;
+  --white: #FFFFFF;
+
+  --text-dark: #1E293B;
+  --text-light: #64748B;
+
+  --border: #E2E8F0;
+
+  --shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+
+  --radius: 16px;
+}
+
+body{
+  background: var(--bg);
+  color: var(--text-dark);
+  font-family:
+  "Segoe UI",
+  sans-serif;
+}

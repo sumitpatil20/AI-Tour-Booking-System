@@ -1,0 +1,5 @@
+package com.tbs.dto.user;
+
+public class UserResponse {
+
+}

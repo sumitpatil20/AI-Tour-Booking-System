@@ -1,0 +1,6 @@
+package com.tbs.enums;
+
+public enum Role {
+	ROLE_ADMIN , ROLE_PLANNER , ROLE_CUSTOMER
+
+}

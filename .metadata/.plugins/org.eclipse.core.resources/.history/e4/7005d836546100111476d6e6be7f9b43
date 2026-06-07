@@ -1,0 +1,7 @@
+package com.tbs.serviceImpl;
+
+import com.tbs.service.ReviewService;
+
+public class ReviewServiceImpl implements ReviewService {
+
+}

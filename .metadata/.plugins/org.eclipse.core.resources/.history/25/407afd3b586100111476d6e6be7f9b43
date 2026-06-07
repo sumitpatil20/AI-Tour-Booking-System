@@ -1,0 +1,53 @@
+package com.tbs.controller;
+
+import java.util.List;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import com.tbs.dto.NotificationRequestDTO;
+import com.tbs.dto.NotificationResponseDTO;
+import com.tbs.service.NotificationService;
+
+import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
+
+@RestController
+@RequiredArgsConstructor
+public class NotificationController {
+
+	private final NotificationService notificationService;
+
+	/*
+	 * Admin APIs
+	 */
+
+	@PostMapping("/admin/notifications")
+	public ResponseEntity<NotificationResponseDTO> createNotification(@RequestBody @Valid NotificationRequestDTO dto) {
+
+		return new ResponseEntity<>(notificationService.createNotification(dto), HttpStatus.CREATED);
+	}
+
+	@GetMapping("/admin/notifications")
+	public ResponseEntity<List<NotificationResponseDTO>> getAllNotificationsForAdmin() {
+
+		return ResponseEntity.ok(notificationService.getAllNotifications());
+	}
+
+	@DeleteMapping("/admin/notifications/{id}")
+	public ResponseEntity<String> deleteNotification(@PathVariable Long id) {
+
+		return ResponseEntity.ok(notificationService.deleteNotification(id));
+	}
+
+	/*
+	 * Customer APIs
+	 */
+
+	@GetMapping("/customer/notifications")
+	public ResponseEntity<List<NotificationResponseDTO>> getAllNotificationsForCustomer() {
+
+		return ResponseEntity.ok(notificationService.getAllNotifications());
+	}
+}

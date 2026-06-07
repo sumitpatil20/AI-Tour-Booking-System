@@ -1,0 +1,7 @@
+package com.tbs.serviceImpl;
+
+import com.tbs.service.DestinationService;
+
+public class DestinationServiceImpl implements DestinationService {
+
+}

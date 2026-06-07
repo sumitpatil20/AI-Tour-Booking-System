@@ -1,0 +1,23 @@
+package com.tbs.entities;
+
+import java.time.LocalDateTime;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.MappedSuperclass;
+import lombok.Getter;
+import lombok.Setter;
+
+@MappedSuperclass
+@Getter
+@Setter
+public class BaseEntity {
+
+	
+	private Long id;
+	
+	@Column(name="created_on" )
+	private LocalDateTime createdOn;
+	
+	@Column(name="last_updated")
+	private LocalDateTime lastUpdated;
+}
