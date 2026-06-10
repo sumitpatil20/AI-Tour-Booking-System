@@ -4,6 +4,13 @@ import { useNavigate, Link } from "react-router-dom";
 import { toast } from "react-toastify";
 
 import { registerUser } from "../../services/authService";
+import {
+  FaUser,
+  FaEnvelope,
+  FaPhoneAlt,
+  FaLock,
+  FaPlaneDeparture,
+} from "react-icons/fa";
 
 function Register() {
   const navigate = useNavigate();
@@ -80,16 +87,34 @@ function Register() {
   };
 
   return (
-    <div className="container">
-      <div className="row min-vh-100 justify-content-center align-items-center">
-        <div className="col-md-6 col-lg-5">
-          <div className="card shadow border-0">
-            <div className="card-body p-4">
+    <div className="register-page">
+      <div className="container">
+        <div className="row min-vh-100 align-items-center">
+          {/* Left Section */}
+          <div className="col-lg-6 d-none d-lg-block">
+            <div className="register-info">
+              <FaPlaneDeparture className="brand-icon" />
+
+              <h1>Start Your Journey</h1>
+
+              <p>
+                Join our AI-powered travel platform and discover personalized
+                tour recommendations, seamless bookings, and unforgettable
+                adventures.
+              </p>
+            </div>
+          </div>
+
+          {/* Right Section */}
+          <div className="col-lg-6">
+            <div className="register-card">
               <h2 className="text-center mb-4">Create Account</h2>
 
               <form onSubmit={handleSubmit}>
-                <div className="mb-3">
-                  <label className="form-label">Full Name</label>
+                <div className="input-group mb-3">
+                  <span className="input-group-text">
+                    <FaUser />
+                  </span>
 
                   <input
                     type="text"
@@ -97,12 +122,14 @@ function Register() {
                     name="fullName"
                     value={formData.fullName}
                     onChange={handleChange}
-                    placeholder="Enter Full Name"
+                    placeholder="Full Name"
                   />
                 </div>
 
-                <div className="mb-3">
-                  <label className="form-label">Email</label>
+                <div className="input-group mb-3">
+                  <span className="input-group-text">
+                    <FaEnvelope />
+                  </span>
 
                   <input
                     type="email"
@@ -110,12 +137,14 @@ function Register() {
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    placeholder="Enter Email"
+                    placeholder="Email Address"
                   />
                 </div>
 
-                <div className="mb-3">
-                  <label className="form-label">Mobile Number</label>
+                <div className="input-group mb-3">
+                  <span className="input-group-text">
+                    <FaPhoneAlt />
+                  </span>
 
                   <input
                     type="text"
@@ -123,12 +152,14 @@ function Register() {
                     name="mobile"
                     value={formData.mobile}
                     onChange={handleChange}
-                    placeholder="Enter Mobile Number"
+                    placeholder="Mobile Number"
                   />
                 </div>
 
-                <div className="mb-3">
-                  <label className="form-label">Password</label>
+                <div className="input-group mb-3">
+                  <span className="input-group-text">
+                    <FaLock />
+                  </span>
 
                   <input
                     type="password"
@@ -136,12 +167,12 @@ function Register() {
                     name="password"
                     value={formData.password}
                     onChange={handleChange}
-                    placeholder="Enter Password"
+                    placeholder="Password"
                   />
                 </div>
 
                 <div className="mb-4">
-                  <label className="form-label">Select Role</label>
+                  <label className="form-label">Register As</label>
 
                   <select
                     className="form-select"
@@ -155,14 +186,14 @@ function Register() {
                   </select>
                 </div>
 
-                <button type="submit" className="btn btn-primary w-100">
-                  Register
+                <button type="submit" className="btn register-btn w-100">
+                  Create Account
                 </button>
               </form>
 
               <p className="text-center mt-4 mb-0">
                 Already have an account?
-                <Link to="/" className="ms-2 text-decoration-none">
+                <Link to="/login" className="login-link">
                   Login
                 </Link>
               </p>

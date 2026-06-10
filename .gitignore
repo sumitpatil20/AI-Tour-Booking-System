@@ -1,0 +1,24 @@
+# Eclipse / STS
+.metadata/
+.project
+.classpath
+.settings/
+.factorypath
+
+# Java / Maven
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

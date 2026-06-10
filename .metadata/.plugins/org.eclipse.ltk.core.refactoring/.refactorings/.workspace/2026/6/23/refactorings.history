@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Rename resource &apos;-1&apos; to &apos;tour_booking_system&apos;" description="Rename resource &apos;-1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/-1" name="tour_booking_system" stamp="1780546098763" updateReferences="true"/>
-</session>

@@ -1,7 +1,0 @@
-package com.tbs.serviceImpl;
-
-import com.tbs.service.TravellerService;
-
-public class TravellerServiceImpl implements TravellerService {
-
-}

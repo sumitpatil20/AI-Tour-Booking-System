@@ -1,8 +1,0 @@
-package com.tbs.enums;
-
-public enum PackageStatus {
-	PENDING ,
-	SUCCESS ,
-	FAILED ,
-	REFUNDED
-}

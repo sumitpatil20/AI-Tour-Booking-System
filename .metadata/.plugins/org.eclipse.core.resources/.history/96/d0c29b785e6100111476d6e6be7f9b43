@@ -1,5 +1,0 @@
-package com.tbs.service;
-
-public interface AIQueryService {
-
-}

@@ -14,4 +14,6 @@ public interface BookingService {
 	BookingResponseDTO getBookingDetails(Long bookingId);
 
 	String cancelBooking(Long bookingId);
+	
+	List<BookingResponseDTO> getBookingsForPlanner(Long plannerId);
 }

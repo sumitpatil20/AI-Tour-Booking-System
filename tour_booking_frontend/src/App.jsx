@@ -21,6 +21,7 @@ import PaymentSuccess from "./pages/customer/PaymentSuccess";
 import MyBookings from "./pages/customer/MyBookings";
 import Wishlist from "./pages/customer/Wishlist";
 import AIPlanner from "./pages/customer/AIPlanner";
+import Contact from "./pages/customer/Contact.jsx";
 import Notifications from "./pages/customer/Notifications";
 
 /* Planner */
@@ -30,7 +31,7 @@ import CreatePackage from "./pages/planner/CreatePackage";
 import EditPackage from "./pages/planner/EditPackage";
 import PackageItinerary from "./pages/planner/PackageItinerary";
 import PackageImages from "./pages/planner/PackageImages";
-
+import PlannerBookings from "./pages/planner/PlannerBookings";
 /* Admin */
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import PendingPackages from "./pages/admin/PendingPackages";
@@ -134,6 +135,14 @@ function App() {
             </ProtectedRoute>
           }
         />
+        <Route
+          path="/contact"
+          element={
+            <ProtectedRoute allowedRoles={["CUSTOMER"]}>
+              <Contact />
+            </ProtectedRoute>
+          }
+        />
 
         <Route
           path="/notifications"
@@ -196,6 +205,14 @@ function App() {
           element={
             <ProtectedRoute allowedRoles={["PLANNER"]}>
               <PackageImages />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/planner/bookings"
+          element={
+            <ProtectedRoute allowedRoles={["PLANNER"]}>
+              <PlannerBookings />
             </ProtectedRoute>
           }
         />

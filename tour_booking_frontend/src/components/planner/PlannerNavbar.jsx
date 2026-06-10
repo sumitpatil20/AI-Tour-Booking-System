@@ -43,6 +43,11 @@ function PlannerNavbar() {
                 Create Package
               </Link>
             </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/planner/bookings">
+                Bookings
+              </Link>
+            </li>
 
             <li className="nav-item">
               <button className="btn btn-light btn-sm" onClick={logout}>

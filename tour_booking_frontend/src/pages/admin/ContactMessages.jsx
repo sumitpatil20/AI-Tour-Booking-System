@@ -8,6 +8,7 @@ import {
   getContactMessages,
   deleteContactMessage,
 } from "../../services/adminService";
+import Footer from "../../components/Footer";
 
 function ContactMessages() {
   const [messages, setMessages] = useState([]);
@@ -99,7 +100,7 @@ function ContactMessages() {
 
                     <button
                       className="btn btn-danger mt-3"
-                      onClick={() => handleDelete(message.id)}
+                      onClick={() => handleDelete(message.contactId)}
                     >
                       Delete
                     </button>
@@ -110,6 +111,7 @@ function ContactMessages() {
           </div>
         )}
       </div>
+      <Footer/>
     </>
   );
 }

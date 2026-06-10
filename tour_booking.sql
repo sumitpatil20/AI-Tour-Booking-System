@@ -41,6 +41,7 @@ select email,user_role
 from users;
 SELECT payment_mode
 FROM payments;
+
 INSERT INTO destinations
 (created_on,is_active,last_updated,destination_name,country,state,city,description,best_season)
 VALUES
@@ -84,6 +85,39 @@ VALUES
 'Bangkok',
 'Nightlife and temples',
 'November-February');
+INSERT INTO hotels
+(created_on,is_active,last_updated,hotel_name,location,description,rating)
+VALUES
+
+(NOW(),1,NOW(),
+'Goa Beach Resort',
+'Goa',
+'Luxury beach resort',
+4.7),
+
+(NOW(),1,NOW(),
+'Manali Heights',
+'Manali',
+'Mountain view hotel',
+4.5),
+
+(NOW(),1,NOW(),
+'Kashmir Palace',
+'Srinagar',
+'Lake view premium stay',
+4.8),
+
+(NOW(),1,NOW(),
+'Dubai Grand Hotel',
+'Dubai',
+'Luxury city hotel',
+4.9),
+
+(NOW(),1,NOW(),
+'Bangkok Plaza',
+'Bangkok',
+'Premium city center hotel',
+4.6);
 
 INSERT INTO tour_packages
 (
@@ -178,3 +212,212 @@ NOW(),1,NOW(),
 5,
 2
 );
+
+INSERT INTO package_images
+(created_on,is_active,last_updated,image_url,tour_package_id)
+VALUES
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2',
+1),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1507525428034-b723cf961d3e',
+1),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1626621341517-bbf3d9990a23',
+2),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1605640840605-14ac1855827b',
+2),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1598091383021-15ddea10925d',
+3),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1581793745862-99fde7fa73d2',
+3),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1512453979798-5ea266f8880c',
+4),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1526495124232-a04e1849168c',
+4),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1508009603885-50cf7c579365',
+5),
+
+(NOW(),1,NOW(),
+'https://images.unsplash.com/photo-1552465011-b4e21bf6e79a',
+5);
+
+INSERT INTO package_itinerary
+(created_on,is_active,last_updated,day_no,title,description,tour_package_id)
+VALUES
+
+(NOW(),1,NOW(),1,
+'Arrival In Goa',
+'Airport pickup and hotel check-in',
+1),
+
+(NOW(),1,NOW(),2,
+'North Goa Tour',
+'Visit Baga Beach, Calangute and Fort Aguada',
+1),
+
+(NOW(),1,NOW(),3,
+'Water Sports',
+'Parasailing, Jet Ski and Banana Ride',
+1),
+
+(NOW(),1,NOW(),4,
+'South Goa Tour',
+'Visit temples and beaches',
+1),
+
+(NOW(),1,NOW(),5,
+'Departure',
+'Checkout and airport drop',
+1);
+
+INSERT INTO package_itinerary
+(created_on,is_active,last_updated,day_no,title,description,tour_package_id)
+VALUES
+
+(NOW(),1,NOW(),1,
+'Arrival Manali',
+'Hotel check-in and local market visit',
+2),
+
+(NOW(),1,NOW(),2,
+'Solang Valley',
+'Snow adventure activities',
+2),
+
+(NOW(),1,NOW(),3,
+'Rohtang Pass',
+'Sightseeing and photography',
+2),
+
+(NOW(),1,NOW(),4,
+'Hadimba Temple',
+'Local sightseeing',
+2),
+
+(NOW(),1,NOW(),5,
+'Shopping',
+'Local handicraft shopping',
+2),
+
+(NOW(),1,NOW(),6,
+'Departure',
+'Checkout and departure',
+2);
+
+INSERT INTO package_itinerary
+(created_on,is_active,last_updated,day_no,title,description,tour_package_id)
+VALUES
+
+(NOW(),1,NOW(),1,
+'Srinagar Arrival',
+'Houseboat stay',
+3),
+
+(NOW(),1,NOW(),2,
+'Dal Lake',
+'Shikara ride',
+3),
+
+(NOW(),1,NOW(),3,
+'Gulmarg',
+'Snow activities',
+3),
+
+(NOW(),1,NOW(),4,
+'Pahalgam',
+'Sightseeing',
+3),
+
+(NOW(),1,NOW(),5,
+'Sonmarg',
+'Nature exploration',
+3),
+
+(NOW(),1,NOW(),6,
+'Local Shopping',
+'Handicrafts and dry fruits',
+3),
+
+(NOW(),1,NOW(),7,
+'Departure',
+'Airport transfer',
+3);
+
+INSERT INTO package_itinerary
+(created_on,is_active,last_updated,day_no,title,description,tour_package_id)
+VALUES
+
+(NOW(),1,NOW(),1,
+'Arrival Dubai',
+'Hotel check-in',
+4),
+
+(NOW(),1,NOW(),2,
+'Burj Khalifa',
+'City sightseeing',
+4),
+
+(NOW(),1,NOW(),3,
+'Desert Safari',
+'Evening safari experience',
+4),
+
+(NOW(),1,NOW(),4,
+'Dubai Mall',
+'Shopping and entertainment',
+4),
+
+(NOW(),1,NOW(),5,
+'Departure',
+'Airport transfer',
+4);
+
+INSERT INTO package_itinerary
+(created_on,is_active,last_updated,day_no,title,description,tour_package_id)
+VALUES
+
+(NOW(),1,NOW(),1,
+'Arrival Bangkok',
+'Hotel check-in',
+5),
+
+(NOW(),1,NOW(),2,
+'Grand Palace',
+'City sightseeing',
+5),
+
+(NOW(),1,NOW(),3,
+'Floating Market',
+'Local cultural experience',
+5),
+
+(NOW(),1,NOW(),4,
+'Temple Tour',
+'Visit famous temples',
+5),
+
+(NOW(),1,NOW(),5,
+'Shopping',
+'Bangkok shopping district',
+5),
+
+(NOW(),1,NOW(),6,
+'Departure',
+'Airport transfer',
+5);

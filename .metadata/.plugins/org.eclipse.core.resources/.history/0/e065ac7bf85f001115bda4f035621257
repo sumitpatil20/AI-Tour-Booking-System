@@ -1,7 +1,0 @@
-package com.tbs.repository;
-
-import org.springframework.data.jpa.repository.JpaRepository;
-
-public class TravellerRepository implements JpaRepository<T, ID> {
-
-}

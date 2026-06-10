@@ -1,9 +1,0 @@
-package com.tbs.repository;
-
-import org.springframework.data.jpa.repository.JpaRepository;
-
-import com.tbs.entities.TourPackage;
-
-public class TourPackageRepository implements JpaRepository<TourPackage, Long> {
-
-}

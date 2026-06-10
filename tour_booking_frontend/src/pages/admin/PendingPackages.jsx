@@ -9,6 +9,7 @@ import {
   approvePackage,
   rejectPackage,
 } from "../../services/adminService";
+import Footer from "../../components/Footer";
 
 function PendingPackages() {
   const [packages, setPackages] = useState([]);
@@ -156,6 +157,7 @@ function PendingPackages() {
           </div>
         )}
       </div>
+      <Footer/>
     </>
   );
 }

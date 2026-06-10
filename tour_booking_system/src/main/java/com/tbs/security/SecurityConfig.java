@@ -42,8 +42,7 @@ public class SecurityConfig {
 
 		http
 
-				.cors(cors -> {
-				})
+				.cors(cors -> {})
 
 				.csrf(csrf -> csrf.disable())
 
@@ -58,7 +57,8 @@ public class SecurityConfig {
 								"/v3/api-docs/**",
 								"/packages/**",
 								"/destinations/**",
-								"/contact").permitAll()
+								"/contact",
+								"/contact/**").permitAll()
 
 						.requestMatchers("/admin/**").hasRole("ADMIN")
 

@@ -55,3 +55,9 @@ export const getPackageDetails = async (packageId) => {
 
   return response.data;
 };
+
+export const getPlannerBookings = async () => {
+  const response = await API.get("/planner/bookings");
+
+  return response.data;
+};

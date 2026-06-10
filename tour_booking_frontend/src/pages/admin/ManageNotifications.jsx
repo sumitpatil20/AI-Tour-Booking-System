@@ -9,6 +9,7 @@ import {
   createNotification,
   deleteNotification,
 } from "../../services/adminService";
+import Footer from "../../components/Footer";
 
 function ManageNotifications() {
   const [notifications, setNotifications] = useState([]);
@@ -145,6 +146,7 @@ function ManageNotifications() {
           ))}
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

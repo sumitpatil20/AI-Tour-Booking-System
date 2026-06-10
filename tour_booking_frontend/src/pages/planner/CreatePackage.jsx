@@ -9,6 +9,7 @@ import PlannerNavbar from "../../components/planner/PlannerNavbar";
 import { createPackage } from "../../services/plannerService";
 
 import { getAllDestinations } from "../../services/destinationService";
+import Footer from "../../components/Footer";
 
 function CreatePackage() {
   const navigate = useNavigate();
@@ -227,6 +228,7 @@ function CreatePackage() {
           </div>
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

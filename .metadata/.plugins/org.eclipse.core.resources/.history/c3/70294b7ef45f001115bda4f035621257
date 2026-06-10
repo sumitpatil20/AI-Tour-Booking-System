@@ -1,9 +1,0 @@
-package com.tbs.repository;
-
-import org.springframework.data.jpa.repository.JpaRepository;
-
-import com.tbs.entities.Hotel;
-
-public class HotelRepository implements JpaRepository<Hotel, Long> {
-
-}

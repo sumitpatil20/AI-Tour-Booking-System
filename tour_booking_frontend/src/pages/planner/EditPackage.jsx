@@ -10,6 +10,7 @@ import { getPackageById, updatePackage } from "../../services/plannerService";
 
 import { getAllDestinations } from "../../services/destinationService";
 
+import Footer from "../../components/Footer"
 function EditPackage() {
   const { id } = useParams();
 
@@ -259,6 +260,7 @@ function EditPackage() {
           </div>
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

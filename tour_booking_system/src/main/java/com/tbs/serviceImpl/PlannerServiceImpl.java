@@ -1,9 +1,14 @@
 package com.tbs.serviceImpl;
 
+import java.util.List;
+
+import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import com.tbs.dto.BookingResponseDTO;
 import com.tbs.dto.PlannerDashboardDTO;
+import com.tbs.entities.Booking;
 import com.tbs.entities.User;
 import com.tbs.enums.PackageStatus;
 import com.tbs.exceptions.ResourceNotFoundException;
@@ -25,6 +30,8 @@ public class PlannerServiceImpl implements PlannerService {
 
 	private final BookingRepository bookingRepo;
 
+	private final ModelMapper mapper;
+
 	@Override
 	public PlannerDashboardDTO getDashboard(String plannerEmail) {
 
@@ -43,6 +50,38 @@ public class PlannerServiceImpl implements PlannerService {
 		dto.setRejectedPackages(packageRepo.countByPlannerAndStatusAndIsActiveTrue(planner, PackageStatus.REJECTED));
 
 		dto.setTotalBookings(bookingRepo.countBookingsByPlanner(planner));
+
+		return dto;
+	}
+
+	@Override
+	public List<BookingResponseDTO> getMyBookings(String email) {
+
+		User planner = userRepo.findByEmail(email)
+				.orElseThrow(() -> new ResourceNotFoundException("Planner not found"));
+
+		return bookingRepo.findBookingsByPlannerId(planner.getId()).stream().map(this::convertToDto).toList();
+	}
+
+	private BookingResponseDTO convertToDto(Booking booking) {
+
+		BookingResponseDTO dto = new BookingResponseDTO();
+
+		dto.setBookingId(booking.getId());
+
+		dto.setBookingNo(booking.getBookingNo());
+
+		dto.setPackageName(booking.getTourPackage().getPackageName());
+
+		dto.setCustomerName(booking.getCustomer().getFullName());
+
+		dto.setTravellers(booking.getTravellers());
+
+		dto.setTotalAmount(booking.getTotalAmount());
+
+		dto.setStatus(booking.getStatus());
+
+		dto.setMobile(booking.getCustomer().getMobile());
 
 		return dto;
 	}

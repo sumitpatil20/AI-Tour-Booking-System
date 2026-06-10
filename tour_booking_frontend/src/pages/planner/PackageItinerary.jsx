@@ -13,6 +13,7 @@ import {
 } from "../../services/itineraryService";
 
 import { getPackageById } from "../../services/plannerService";
+import Footer from "../../components/Footer";
 
 function PackageItinerary() {
   const { id } = useParams();
@@ -236,6 +237,7 @@ function PackageItinerary() {
           ))}
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

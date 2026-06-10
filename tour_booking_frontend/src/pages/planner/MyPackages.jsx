@@ -7,6 +7,7 @@ import { toast } from "react-toastify";
 import PlannerNavbar from "../../components/planner/PlannerNavbar";
 
 import { getMyPackages, deletePackage } from "../../services/plannerService";
+import Footer from "../../components/Footer";
 
 function MyPackages() {
   const [packages, setPackages] = useState([]);
@@ -157,6 +158,7 @@ function MyPackages() {
           </table>
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

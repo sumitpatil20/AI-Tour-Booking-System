@@ -1,5 +1,0 @@
-package com.tbs.exceptions;
-
-public class ResourceNotFoundException {
-
-}

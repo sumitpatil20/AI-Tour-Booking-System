@@ -749,7 +749,7 @@ Used For:
 - Navigation Icons
 - Dashboard Icons
 
----
+
 
 # 🚀 Future Enhancements
 
@@ -764,12 +764,118 @@ Used For:
 - Multi-language Support
 
 ---
+## 🏠 Guest Home Page
+
+![Guest Home Page](Screenshots/GuestPage.png)
+
+## 🔍 Guest Search Packages
+
+![Guest Search](Screenshots/GuestSearch.png)
+
+---
+# 👤 Customer Module
+
+## 🏡 Customer Home Page
+
+![Customer Home](Screenshots/CustomerHomePage.png)
+
+## 🌍 Popular Destinations
+
+![Popular Destinations](Screenshots/CustomerPopularDestination.png)
+
+## 📦 Browse Tour Packages
+
+![Tour Packages](Screenshots/CustomerSeeTourPackages.png)
+
+## 📄 Package Details
+
+![Package Details](Screenshots/CutomerViewDetails.png)
+
+## ❤️ Wishlist Management
+
+![Wishlist](Screenshots/CustomerWishlist.png)
+
+## 📝 Create Booking & Add Travellers
+
+![Create Booking](Screenshots/CreateBookingAddNoOfTraveller.png)
+
+## 📋 My Bookings
+
+![My Bookings](Screenshots/CutomerMyBookings.png)
+
+## 🔔 Customer Notifications
+
+![Notifications](Screenshots/CustomerSeeNotificationCreatedByAdmin.png)
+
+## 📩 Contact Page
+
+![Contact Page](Screenshots/CustomerContactPage.png)
+
+## 📤 Send Message to Admin
+
+![Send Message](Screenshots/CustomerSendMessageThroughContact.png)
+
+# 🤖 AI Travel Planner
+
+## ✨ AI Powered Travel Planning
+
+![AI Tour Planner](Screenshots/AITourPlanner.png)
+
+
+# 🧳 Tour Planner Module
+
+## 📦 Manage Tour Packages
+
+![Manage Packages](Screenshots/EditPlannerPackage.png)
+
+## 🗺️ Package Itinerary
+
+![Package Itinerary](Screenshots/PackageItinerary.png)
+
+## 📅 Day Wise Itinerary
+
+![Day Wise Itinerary](Screenshots/PackageItenaryDays.png)
+
+## 👀 View Day Wise Itinerary
+
+![View Itinerary Days](Screenshots/PackageItineraryDaysView.png)
+
+
+# 👨‍💼 Admin Module
+
+## 📊 Admin Dashboard
+
+![Admin Dashboard](Screenshots/AdminDashboard.png)
+
+## 🌍 Manage Destinations
+
+![Manage Destinations](Screenshots/AdminManageDestinations.png)
+
+## ➕ Add Destination
+
+![Add Destination](Screenshots/AdminAddedDestination.png)
+
+## 🔔 Create Notification
+
+![Create Notification](Screenshots/AdminManageNotifications.png)
+
+## 📢 View Notifications
+
+![View Notifications](Screenshots/AdminNotifications.png)
+
+## ❌ Delete Notification
+
+![Delete Notification](Screenshots/AdminDeleteNotification.png)
+
+## 📩 Customer Messages
+
+![Customer Messages](Screenshots/AdminCotactSeeTheMsgOfCustomer.png)
 
 # 👨‍💻 Developer
 
 **Sumit Vijay Patil**
 
-BE Computer Science  
+BE Computer Engineer  
 Full Stack Java Developer
 
 ---

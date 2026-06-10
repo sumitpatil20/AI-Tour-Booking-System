@@ -6,6 +6,7 @@ import PlannerNavbar from "../../components/planner/PlannerNavbar";
 import { addImage, getImages, deleteImage } from "../../services/imageService";
 
 import { toast } from "react-toastify";
+import Footer from "../../components/Footer";
 
 function PackageImages() {
   const { id } = useParams();

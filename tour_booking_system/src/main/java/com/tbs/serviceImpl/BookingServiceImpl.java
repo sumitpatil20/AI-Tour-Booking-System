@@ -116,7 +116,6 @@ public class BookingServiceImpl implements BookingService {
 
 		return "Booking Cancelled Successfully";
 	}
-
 	private BookingResponseDTO mapToResponse(Booking booking) {
 
 		BookingResponseDTO dto = new BookingResponseDTO();
@@ -133,8 +132,50 @@ public class BookingServiceImpl implements BookingService {
 
 		dto.setTotalAmount(booking.getTotalAmount());
 
-		dto.setStatus(booking.getStatus().name());
+		dto.setStatus(booking.getStatus());
 
 		return dto;
 	}
+	@Override
+	public List<BookingResponseDTO>
+	        getBookingsForPlanner(Long plannerId) {
+
+	    return bookingRepo
+	            .findBookingsByPlannerId(plannerId)
+	            .stream()
+	            .map(this::convertToDto)
+	            .toList();
+	}
+	private BookingResponseDTO convertToDto(
+	        Booking booking) {
+
+	    BookingResponseDTO dto =
+	            new BookingResponseDTO();
+
+	    dto.setBookingId(
+	            booking.getId());
+
+	    dto.setBookingNo(
+	            booking.getBookingNo());
+
+	    dto.setPackageName(
+	            booking.getTourPackage()
+	                   .getPackageName());
+
+	    dto.setCustomerName(
+	            booking.getCustomer()
+	                   .getFullName());
+
+	    dto.setTravellers(
+	            booking.getTravellers());
+
+	    dto.setTotalAmount(
+	            booking.getTotalAmount());
+
+	    dto.setStatus(
+	            booking.getStatus());
+
+	    return dto;
+	}
+	
 }

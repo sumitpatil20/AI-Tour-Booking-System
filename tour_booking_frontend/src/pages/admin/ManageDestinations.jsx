@@ -10,6 +10,7 @@ import {
   updateDestination,
   deleteDestination,
 } from "../../services/adminService";
+import Footer from "../../components/Footer";
 
 function ManageDestinations() {
   const [destinations, setDestinations] = useState([]);
@@ -266,6 +267,7 @@ function ManageDestinations() {
           ))}
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

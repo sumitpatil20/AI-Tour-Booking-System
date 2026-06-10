@@ -1,7 +1,0 @@
-package com.tbs.serviceImpl;
-
-import com.tbs.service.BookingService;
-
-public class BookingServiceImpl implements BookingService {
-
-}

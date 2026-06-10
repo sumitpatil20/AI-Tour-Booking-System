@@ -1,7 +1,0 @@
-package com.tbs.serviceImpl;
-
-import com.tbs.service.NotificationService;
-
-public class NotificationServiceImpl implements NotificationService{
-
-}

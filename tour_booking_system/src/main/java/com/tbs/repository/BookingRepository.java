@@ -5,6 +5,7 @@ import java.util.Optional;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
 import com.tbs.entities.Booking;
@@ -27,4 +28,12 @@ public interface BookingRepository extends JpaRepository<Booking, Long> {
 			and b.tourPackage.planner = :planner
 			""")
 	Long countBookingsByPlanner(User planner);
+
+	@Query("""
+			select b
+			from Booking b
+			where b.tourPackage.planner.id = :plannerId
+			and b.isActive = true
+			""")
+	List<Booking> findBookingsByPlannerId(@Param("plannerId") Long plannerId);
 }

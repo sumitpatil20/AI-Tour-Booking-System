@@ -1,5 +1,0 @@
-package com.tbs.enums;
-
-public enum PaymentMode {
-
-}

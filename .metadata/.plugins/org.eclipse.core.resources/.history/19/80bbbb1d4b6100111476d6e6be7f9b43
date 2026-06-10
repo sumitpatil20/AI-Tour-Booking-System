@@ -1,7 +1,0 @@
-package com.tbs.serviceImpl;
-
-import com.tbs.service.AdminService;
-
-public class AdminServiceImpl implements AdminService {
-
-}

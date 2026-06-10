@@ -1,5 +1,7 @@
 package com.tbs.dto;
 
+import com.tbs.enums.BookingStatus;
+
 import lombok.Getter;
 import lombok.Setter;
 
@@ -19,5 +21,8 @@ public class BookingResponseDTO {
 
     private Double totalAmount;
 
-    private String status;
+    private BookingStatus status;
+    
+	private String mobile;
+
 }

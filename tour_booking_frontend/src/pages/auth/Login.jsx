@@ -1,14 +1,12 @@
 import { useState, useContext } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { FaEnvelope, FaLock, FaPlaneDeparture } from "react-icons/fa";
 
 import { toast } from "react-toastify";
-
 import { loginUser } from "../../services/authService";
-
 import { AuthContext } from "../../context/AuthContext";
 
 function Login() {
-
   const navigate = useNavigate();
 
   const { login } = useContext(AuthContext);
@@ -19,7 +17,6 @@ function Login() {
   });
 
   const handleChange = (e) => {
-
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
@@ -27,38 +24,23 @@ function Login() {
   };
 
   const handleSubmit = async (e) => {
-
     e.preventDefault();
 
     try {
+      const response = await loginUser(formData);
 
-      const response =
-        await loginUser(formData);
-
-      login(
-        response.token,
-        response.role
-      );
+      login(response.token, response.role);
 
       toast.success(response.message);
 
       if (response.role === "ADMIN") {
-
         navigate("/admin/dashboard");
-
-      } else if (
-        response.role === "PLANNER"
-      ) {
-
+      } else if (response.role === "PLANNER") {
         navigate("/planner/dashboard");
-
       } else {
-
         navigate("/home");
       }
-
     } catch (error) {
-
       toast.error(
         error.response?.data?.message ||
         "Login Failed"
@@ -67,74 +49,106 @@ function Login() {
   };
 
   return (
+    <div className="login-page">
 
-    <div className="container">
+      <div className="container">
 
-      <div className="row vh-100 justify-content-center align-items-center">
+        <div className="row min-vh-100 align-items-center">
 
-        <div className="col-md-5">
+          {/* Left Side */}
+          <div className="col-lg-6 d-none d-lg-block">
 
-          <div className="card shadow p-4">
+            <div className="login-info">
 
-            <h2 className="text-center mb-4">
-              Login
-            </h2>
+              <FaPlaneDeparture
+                className="brand-icon"
+              />
 
-            <form onSubmit={handleSubmit}>
+              <h1>
+                AI Tour Booking System
+              </h1>
 
-              <div className="mb-3">
+              <p>
+                Discover destinations,
+                plan smarter journeys,
+                and create unforgettable
+                travel experiences with AI.
+              </p>
 
-                <label>
-                  Email
-                </label>
+            </div>
 
-                <input
-                  type="email"
-                  name="email"
-                  className="form-control"
-                  value={formData.email}
-                  onChange={handleChange}
-                  required
-                />
-              </div>
+          </div>
 
-              <div className="mb-3">
+          {/* Right Side */}
+          <div className="col-lg-6">
 
-                <label>
-                  Password
-                </label>
+            <div className="login-card">
 
-                <input
-                  type="password"
-                  name="password"
-                  className="form-control"
-                  value={formData.password}
-                  onChange={handleChange}
-                  required
-                />
-              </div>
+              <h2 className="text-center mb-4">
+                Welcome Back
+              </h2>
 
-              <button
-                type="submit"
-                className="btn btn-primary w-100"
-              >
-                Login
-              </button>
+              <form onSubmit={handleSubmit}>
 
-            </form>
+                <div className="input-group mb-3">
 
-            <p className="text-center mt-3">
+                  <span className="input-group-text">
+                    <FaEnvelope />
+                  </span>
 
-              New User ?
+                  <input
+                    type="email"
+                    name="email"
+                    className="form-control"
+                    placeholder="Enter Email"
+                    value={formData.email}
+                    onChange={handleChange}
+                    required
+                  />
 
-              <Link
-                to="/register"
-                className="ms-2"
-              >
-                Register
-              </Link>
+                </div>
 
-            </p>
+                <div className="input-group mb-4">
+
+                  <span className="input-group-text">
+                    <FaLock />
+                  </span>
+
+                  <input
+                    type="password"
+                    name="password"
+                    className="form-control"
+                    placeholder="Enter Password"
+                    value={formData.password}
+                    onChange={handleChange}
+                    required
+                  />
+
+                </div>
+
+                <button
+                  type="submit"
+                  className="btn login-btn w-100"
+                >
+                  Login
+                </button>
+
+              </form>
+
+              <p className="text-center mt-4">
+
+                New User?
+
+                <Link
+                  to="/register"
+                  className="register-link"
+                >
+                  Register
+                </Link>
+
+              </p>
+
+            </div>
 
           </div>
 

@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import AdminNavbar from "../../components/admin/AdminNavbar";
 
 import { getAdminDashboard } from "../../services/adminService";
+import Footer from "../../components/Footer";
 
 function AdminDashboard() {
   const [dashboard, setDashboard] = useState(null);
@@ -162,6 +163,7 @@ function AdminDashboard() {
           </div>
         </div>
       </div>
+      <Footer/>
     </>
   );
 }

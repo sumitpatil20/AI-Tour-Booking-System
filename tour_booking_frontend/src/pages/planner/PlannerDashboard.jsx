@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import PlannerNavbar from "../../components/planner/PlannerNavbar";
 
 import { getPlannerDashboard } from "../../services/plannerService";
+import Footer from "../../components/Footer";
 
 function PlannerDashboard() {
   const [dashboard, setDashboard] = useState(null);
@@ -96,6 +97,7 @@ function PlannerDashboard() {
           </div>
         </div>
       </div>
+      <Footer/>
     </>
   );
 }
