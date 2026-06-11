@@ -1,4 +1,4 @@
-# 🌍 Tour Booking System (TBS)
+# 🌍 Tour Booking and AI Planner System
 
 A full-stack Tour Booking and Travel Planning platform developed using Spring Boot, ReactJS, JWT Security, MySQL, and Google Gemini AI.
 
@@ -6,7 +6,7 @@ A full-stack Tour Booking and Travel Planning platform developed using Spring Bo
 
 # 📌 Project Overview
 
-The Tour Booking System (TBS) is a role-based travel management platform that enables:
+The Tour Booking and AI Planner System is a role-based travel management platform that enables:
 
 - Customers to explore tour packages, book tours, manage travellers, make payments, maintain wishlists, submit reviews, and generate AI-powered travel plans.
 - Tour Planners to create and manage tour packages, itineraries, images, and package content.
